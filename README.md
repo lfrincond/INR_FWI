@@ -57,7 +57,7 @@ pip install git+https://github.com/devitocodes/devito.git torch numpy scipy matp
 ## Running
 
 ```bash
-git clone [<repo-url>](https://github.com/lfrincond/INR_FWI.git)
+git clone https://github.com/lfrincond/INR_FWI.git
 cd INR_FWI_github
 jupyter notebook implicit_FWI.ipynb
 ```
